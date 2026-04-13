@@ -1,0 +1,24 @@
+2.1
+
+A função tem como objetivo verificar erros antes de chamar a função dos dados.
+Em caso de sucesso ela chama a função de dados apresenta um ok e os dados da função chamada.
+Em falha temporária a função se repete +2 vezes com tempo de espera igual 2s elevado ao número de tentativas.
+Em falha permanente aou pós a 3° tentativa, manda uma mensagem de erro.
+
+2.2
+
+° 3 vezes. 1 inicial e mais 2 vezes com a persistência do erro.
+° 2 na primeira e 4 na segunda. Na terceira ele envia a mensagem de erro.
+° "status": "ERRO_TEMPORARIO_ESGOTADO", "dados": None
+
+2.3
+A função usa recursão para realizar as tentativas, que basicamente ocupa um novo espaço a cada tentativa
+sem substituir as anteriores, consumindo espaço desnecessário principalmente em casos de larga escala.
+Eu usaria uma estrutura de loop adequado como for para as tentativas.
+E um jitter para tornar a espera um pouco mais aleatoria ajudaria um pouco os servidores em relação
+a uma alta carga de requisições.
+
+2.3
+Estabeleceria os 30s como uma constante e contaria o tempo do loop com .time,
+interrompendo a função em caso a contagem alcance a constante e/ou verifiacando a possibilidade de sleep
+de acordo com o tempo restante (constante - contagem)

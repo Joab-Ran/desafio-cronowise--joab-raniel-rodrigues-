@@ -1,0 +1,12 @@
+3.1
+
+° o primeiro print imprime true o segundo print imprime false
+° FALHA_DEFINITIVA e 3 tentativas
+
+3.2
+
+° Antes da requisição completar, a tela vai mostrar apenas Carregando...
+° Ele re-executa, estabelece a nova requisição e renderiza os novos dados.
+° Se tenant-a demorar demais e tenant-b for rápida, a pode sobrescrever b. Uma condição de corrida.
+Além disso o loading não muda para true na mudança do tenantId. O que gera uma incongruência de dados
+até que os novos dados sejam carregados.

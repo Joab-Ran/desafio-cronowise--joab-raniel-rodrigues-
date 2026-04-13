@@ -1,0 +1,15 @@
+1.1 Pergunta Conceitual
+    Você tem uma lista com 1 milhão de registros. Precisa verificar se um 
+    CPF específico já existe nessa lista. Você faria isso com:
+
+        (a) Percorrer a lista do início ao fim comparando cada item
+        (b) Transformar a lista em um conjunto (set/HashSet) e usar busca direta
+    
+    Explique em 3–5 linhas por que uma abordagem é melhor que a outra e em que situação 
+    você escolheria cada uma.
+
+Resposta:
+    Se a ordem dos registros não importar o set é a melhor opção pela sua velocidade.
+    Já que sua busca direta é mais rápida que a comparação unitária.
+    Mas é importante lembrar que o set não preserva a ordem da lista e apresenta apenas itens únicos.
+    Se é importante manter a ordem dos registros ou apresentar duplicatas a comparação é a opção mais adequada.
